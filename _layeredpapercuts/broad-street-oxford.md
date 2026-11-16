@@ -2,7 +2,7 @@
 _schema: default
 identifier: broad-street-oxford
 name: Broad Street, Oxford
-price: '375'
+price:
 featured_image: /assets/images/broad-street-oxford-ws-1.jpg
 featured_image_title:
 button_text:
@@ -23,19 +23,19 @@ images:
     image_title:
     image_description:
 ---
-### £375.00
+###
 
 The frontages of buildings on Broad Street, Oxford. Including the long-standing and much-loved Broad Canvas Art shop (the green shop).
 
 Handcut, layered paper
 
-#### <br>Size
+#### <br />Size
 
 23 x 28cm framed size
 
 White mount in a black frame
 
-#### <br>Shipping
+#### <br />Shipping
 
 Free packing and postage with the UK mainland.
 
