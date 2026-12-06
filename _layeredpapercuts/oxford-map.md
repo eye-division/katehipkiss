@@ -20,11 +20,15 @@ images:
     image_title:
     image_description:
 ---
-###
+### £225.00
 
-£225.00<br /><br />Handcut, layered paper<br /><br />**Size**
+Handcut, layered paper
 
-21 x 21 cm framed size<br />Black wooden frame, floated on a black mount
+#### Size
+
+21 x 21 cm framed size
+
+Black wooden frame, floated on a black mount
 
 #### Shipping
 
@@ -32,8 +36,6 @@ images:
 
 *Please contact me before purchase for a quote for shipping outside mainland UK.*
 
-*Unfortunately due to the new GPSR regulations I am no longer able to ship to the EU or Northern Ireland.*
-
-&nbsp;
+*Unfortunately due to the new GPSR regulations I am no longer able to ship to the EU or Northern Ireland.*&nbsp;
 
 &nbsp;
