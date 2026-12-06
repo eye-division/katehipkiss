@@ -10,10 +10,7 @@ images:
   - image_path: /assets/images/mini-full-moon-ws-1.jpg
     image_title:
     image_description:
-  - image_path: /assets/images/mini-full-moon-framed-ws.jpg
-    image_title:
-    image_description:
-  - image_path: /assets/images/mini-full-moon-framed-side-view-ws.jpg
+  - image_path: ''
     image_title:
     image_description:
 ---
