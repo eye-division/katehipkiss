@@ -2,7 +2,7 @@
 _schema: default
 identifier: high-street-oxford
 name: High Street, Oxford
-price:
+price: '375'
 featured_image: /assets/images/high-street-oxford-ws.jpg
 featured_image_title:
 button_text:
@@ -14,9 +14,9 @@ images:
     image_title:
     image_description:
 ---
-\###
+### £375.00
 
-The frontages of buildings on the High Street, Oxford. Including the Grand Cafe and Antiques on High.
+<br />The frontages of buildings on the High Street, Oxford. Including the Grand Cafe and Antiques on High.
 
 Handcut, layered paper
 
