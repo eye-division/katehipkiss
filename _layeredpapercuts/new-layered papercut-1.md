@@ -20,11 +20,11 @@ images:
     image_title:
     image_description:
 ---
-### Oxford Map
+###
 
 £225.00<br /><br />Handcut, layered paper<br /><br />**Size**
 
-21 x 21 cm framed size<br />Black wooden frame with a black mount
+21 x 21 cm framed size<br />Black wooden frame, floated on a black mount
 
 #### Shipping
 
