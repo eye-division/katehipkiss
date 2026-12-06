@@ -2,7 +2,7 @@
 _schema: default
 identifier: mini-earth
 name: Mini Earth
-price: '295'
+price: '275'
 featured_image: /assets/images/earth-framed-ws.jpg
 featured_image_title:
 button_text:
@@ -14,13 +14,13 @@ images:
     image_title:
     image_description:
 ---
-## £295.00
+## £275.00
 
 10 layers of handcut paper
 
 #### Size
 
-21 x 21cm framed size<br>Black frame with a black mount
+18 x 18cm mounted size<br />Black mount, unframed
 
 #### Shipping
 
