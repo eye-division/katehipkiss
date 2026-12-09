@@ -32,4 +32,4 @@ The sculpture is hand-cut using a scalpel and 160gsm acid-free paper.
 
 Sculpture: 12(h) x 10(w) x 8(d)cm<br />Acrylic case: 21(h) x 17(w) x 16(w)cm
 
-###### <br />After Words will be exhibited in *Works on Paper* at [Green & Stone Gallery](https://www.thegalleryatgreenandstone.com/){: target="_blank" rel="noreferrer nofollow noopener"} in London from 11th Jan - 3rd Feb 2027
+#### <br />After Words will be exhibited in *Works on Paper* at [Green & Stone Gallery](https://www.thegalleryatgreenandstone.com/){: target="_blank" rel="noreferrer nofollow noopener"} in London from 11th Jan - 3rd Feb 2027
