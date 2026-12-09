@@ -20,7 +20,7 @@ images:
     image_title: A Way To Go
     image_description:
 ---
-### £1,050.00<br>
+### £1,050.00<br />
 
 ‘*A Way To Go’* reflects upon the significant journeys and experiences throughout our lives that continue to shape us. Some are fundamental to who we are while some remain buried within us, impacting our lives in ways we don’t readily understand.
 
@@ -28,8 +28,8 @@ The form of the house embodies a sense of security and comfort, which is juxtapo
 
 The sculpture is hand-cut from used OS maps and the residual ‘memories’ of lived experiences are an intrinsic part of this work but will remain unknown and unknowable; absent while remaining present.
 
-#### <br>Size
+#### <br />Size
 
-Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br>Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm
+Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br />Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm
 
-#### <br>This sculpture will be exhibited in the *Out of Paper* Exhibition at Falmouth Art Gallery from 4th October 2025 - 24th January 2026.
+####
