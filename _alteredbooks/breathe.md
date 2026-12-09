@@ -27,6 +27,8 @@ The work focuses on the 20 countries with the highest CO2 emissions around the w
 
 #### Size
 
-39(h) x 30(w) x 20(d) cm<br>
+39(h) x 30(w) x 20(d) cm<br />
 
-#### This sculpture will be exhibited in the *Out of Paper* Exhibition at Falmouth Art Gallery from 4th October 2025 - 24th January 2026.
+#### Shipping
+
+Free packing and postage via art courier (please allow 3-4 weeks) within the UK mainland.<br /><br />Please contact me before purchase for a quote for shipping outside mainland UK. <br /><br />*Unfortunately due to the new GPSR regulations I am no longer able to ship to the EU or Northern Ireland.*
