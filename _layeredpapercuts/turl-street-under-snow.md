@@ -16,13 +16,13 @@ images:
 ---
 ### £375.00
 
-Handcut, layered paper
+Handcut, layered paper<br />
 
 #### Size
 
 26x 20cm mounted size
 
-White mount, unframed
+White mount, unframed<br />
 
 #### Shipping
 
