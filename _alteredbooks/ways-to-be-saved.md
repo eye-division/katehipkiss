@@ -2,7 +2,7 @@
 _schema: default
 identifier: Ways-To-Be-Saved
 name: Ways To Be Saved
-price: '2500'
+price:
 featured_image: /assets/images/ways-to-be-saved-ws.jpg
 featured_image_title:
 button_text:
@@ -23,16 +23,16 @@ images:
     image_title:
     image_description:
 ---
-### **£2,500.00**
+###
 
 On the surface this is an exploration of the different types of information that are communicated through this one book and our innate understanding of paper as a means of communicating information.
 
 It is also a sideways look at ourselves as human beings and how our progression of knowledge and our desire to understand ourselves and the universe better may be the way in which we are able to save ourselves and our planet.
 
-### <br>Size
+### <br />Size
 
-40(w) x 27.5(d) x 14(h)cm<br>50(w) x 37(d) x 21(h)cm (size of case)
+40(w) x 27.5(d) x 14(h)cm<br />50(w) x 37(d) x 21(h)cm (size of case)
 
-### Shipping
+###
 
-Free postage via art courier (please allow 3-4 weeks) within the UK mainland.<br><br>Please contact me before purchase for a quote for shipping outside mainland UK. *Unfortunately due to the new GPSR regulations I am no longer able to ship to the EU or Northern Ireland.*
+##### 'Ways to be Saved' will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
