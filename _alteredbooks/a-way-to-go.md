@@ -20,7 +20,7 @@ images:
     image_title: A Way To Go
     image_description:
 ---
-### £1,050.00<br />
+###
 
 ‘*A Way To Go’* reflects upon the significant journeys and experiences throughout our lives that continue to shape us. Some are fundamental to who we are while some remain buried within us, impacting our lives in ways we don’t readily understand.
 
@@ -30,6 +30,6 @@ The sculpture is hand-cut from used OS maps and the residual ‘memories’ of l
 
 #### <br />Size
 
-Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br />Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm
+Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br />Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm<br />
 
-####
+##### 'A Way To Go' will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
