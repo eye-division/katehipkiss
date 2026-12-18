@@ -23,7 +23,7 @@ images:
     image_title:
     image_description:
 ---
-###
+\###
 
 On the surface this is an exploration of the different types of information that are communicated through this one book and our innate understanding of paper as a means of communicating information.
 
@@ -33,6 +33,6 @@ It is also a sideways look at ourselves as human beings and how our progression 
 
 40(w) x 27.5(d) x 14(h)cm<br />50(w) x 37(d) x 21(h)cm (size of case)
 
-###
+\###
 
-##### 'Ways to be Saved' will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
+##### ‘Ways to be Saved’ will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
