@@ -30,6 +30,6 @@ The sculpture is hand-cut from used OS maps and the residual ‘memories’ of l
 
 #### <br />Size
 
-Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br />Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm<br />
+Sculpture: 16(h) x 9.5(w) x 9.5(d)cm<br />Acrylic case: 21(h) x 16.5(w) x 16.5(w)cm<br /><br />
 
 #### ‘A Way To Go’ will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
