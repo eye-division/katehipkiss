@@ -14,7 +14,7 @@ images:
     image_title: We Came to be Here
     image_description:
 ---
-###
+&nbsp;
 
 ‘*We Came to be Here*’ reflects upon early human migration across the globe from Africa (the central globe) and our need as humans to push outwards; to grow, multiply and control, and the impact of this behaviour on the planet.
 
@@ -26,6 +26,6 @@ In this work 12 globes nestle one inside another; too dense to see through to th
 
 11cm diameter<br />18cm (w) x 18cm (d) x 16cm (h) (size of case)
 
-####
+&nbsp;
 
-##### 'We Came to be Here' will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
+#### ‘We Came to be Here’ will be exhibited in [Global Paper 7](https://stadtmuseum.deggendorf.de/){: target="_blank" rel="noopener"}, the International Paper Art Triennial in Deggendorf, Germany from 9th May - 10th October 2027
